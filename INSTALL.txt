@@ -1,0 +1,37 @@
+INSTALACIÓN Y REQUISITOS DEL SISTEMA - install.txt
+
+Este sistema puede ejecutarse en Linux (Ubuntu) y Windows. A continuación se explican los pasos necesarios para su instalación:
+
+REQUISITOS:
+- Python 3.7 o superior
+- Paquetes de Python: colorama
+
+INSTALACIÓN EN UBUNTU / LINUX:
+1. Instalar Python (si no está instalado):
+   sudo apt update
+   sudo apt install python3 python3-pip
+
+2. Averiguar la ruta:
+   which python3
+
+3. Instalar dependencias del script:
+   sudo apt-get install python3-coloroma
+   sudo apt-get install python3-collections-extended
+
+4. Dar permisos al script (si se guarda como .py):
+   chmod u+x SBCScan.py
+
+5. Ejecutar el script:
+   python3 SBCScan.py
+
+INSTALACIÓN EN WINDOWS:
+1. Instalar Python desde https://www.python.org/downloads/
+2. Durante la instalación, asegurarse de marcar la opción "Add Python to PATH".
+3. Abrir CMD o PowerShell y ejecutar:
+   pip install colorama
+4. Ejecutar el script con:
+   python SBCScan.py
+
+RECOMENDACIONES:
+- Asegúrate de tener permisos de lectura sobre los archivos de logs.
+- Exporta los logs de Windows en formato XML desde el Visor de eventos.
